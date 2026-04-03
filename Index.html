@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>🕉️ महाकाल लोक — Mahakal Lok</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Sanskrit:ital@0;1&family=Cinzel+Decorative:wght@400;700;900&family=Crimson+Pro:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Particle Canvas -->
+  <canvas id="particles"></canvas>
+
+  <!-- Flame Overlay -->
+  <div class="flame-overlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="om-symbol">ॐ</div>
+    <h1 class="site-title">महाकाल लोक</h1>
+    <p class="site-subtitle">Mahakal Lok — Sacred Mantras & Blessings</p>
+    <div class="trishul-divider">⚔️ 🔱 ⚔️</div>
+  </header>
+
+  <!-- NAV -->
+  <nav id="main-nav">
+    <button class="nav-btn active" data-filter="all">सभी मंत्र</button>
+    <button class="nav-btn" data-filter="shiva">शिव मंत्र</button>
+    <button class="nav-btn" data-filter="mahakal">महाकाल</button>
+    <button class="nav-btn" data-filter="aarti">आरती</button>
+    <button class="nav-btn" data-filter="chalisa">चालीसा</button>
+    <button class="nav-btn" data-filter="stuti">स्तुति</button>
+    <button class="nav-btn" data-filter="krishna">कृष्ण भक्ति</button>
+    <button class="nav-btn" data-filter="ram">राम भक्ति</button>
+    <button class="nav-btn" data-filter="shyam">श्याम भक्ति</button>
+  </nav>
+
+  <!-- MAIN GRID -->
+  <main id="mantra-grid">
+    <!-- Cards injected by JS -->
+  </main>
+
+  <!-- MODAL -->
+  <div id="modal-overlay" class="hidden">
+    <div id="modal-box">
+      <button id="modal-close">✕</button>
+      <img id="modal-img" src="" alt=""/>
+      <div id="modal-body">
+        <h2 id="modal-title"></h2>
+        <p id="modal-category"></p>
+        <div id="modal-mantra"></div>
+        <p id="modal-meaning"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p class="footer-om">ॐ नमः शिवाय 🔱 हर हर महादेव</p>
+    <p class="footer-sub">© 2026 - 9026 महाकाल लोक — Jai Mahakal</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
